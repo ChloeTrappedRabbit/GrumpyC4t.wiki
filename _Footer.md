@@ -1,5 +1,4 @@
 # <p align="center">Unease (Animation)<br>
-  <a href="#">Link 3</a>
   <br><br>
 ### Introduction
 ### Sinopsis
