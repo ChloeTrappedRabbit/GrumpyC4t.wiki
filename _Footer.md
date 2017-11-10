@@ -1,4 +1,4 @@
-# Unease (Animation)
+# <p style="text-align: center;">Unease (Animation)</p>
 ### Introduction
 ### Sinopsis
 Once upon a time, there was a child loved by her mother, but rejected by other people. There was a reason: this little child has a power of turning organic things into inanimate objects.
