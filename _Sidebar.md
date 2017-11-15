@@ -1,11 +1,13 @@
 * [Home](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki)
 * [Concept Art](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Concept-Art)
-    * [Character Design](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Character-design)
-    * Enviroment
-    * Props
-* Sinopsis
-* ??????
-    * Script
-    * Technical Script
-
+  * [Character Design](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Character-design)
+  * [Enviroment](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Enviroment)
+  * [Props](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Props)
+* [Sinopsis](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Sinopsis)
+* [Narrative](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Narrative)
+  * [Script](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Script)
+  * [Technical Script](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Technical-Script)
+* [Storyboard & Animatic](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Storyboard-&-Animatic)
+  * [Storyboard](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Storyboard)
+  * [Animatic](https://github.com/ChloeTrappedRabbit/GrumpyC4t/wiki/Animatic)
 
