@@ -1,11 +1,37 @@
-# Script
+***
+# Unease Script.
+### Inicial script sequence
+***
+1. EXT. Street, day. <br>
+Girl (8), standing alone forward unknow people, holding a dog plush.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Narrator: (Voice in off)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Once upon a time, a girl was born beside the people’s distrust.<br>
+Girl (8), people walking behind her.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Narrator: (Voice in off)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There was a reason: this child has a power, that others thought was evil. <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;She could turn living things into lifeless objects.<br>
+***
+2. EXT. Street, day.<br>
+FLASHBACK:<br>
+Girl (8), hugs her dog and transforms him into a plush.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Narrator: (Voice in off)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sadly, the first try was unintentional.<br>
+***
+3. EXT. street, day.<br>
+Girl (8), cries and then Mother (38) takes her hand and talks to her.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Narrator: (Voice in off)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yet, she stayed in isolation.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Her mother still kept saying that everyone will love her <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;when she’ll grow up. <br>
+***
+4. EXT. street, day.<br>
+Girl (15), distracted when Boy (17) walks near her, she looks at him and falls in love and gives him a love letter, <br> but she is rejected.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Narrator: (Voice in off)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The day she felt in love, her heart was opened up. <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;But the boy felt no affection, aggressive was the moment of his (her, the) rejection.<br>
+***
+5. INT. home, day.<br>
+Girl (15) transforms him into a plush and stores it into a shelve<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Narrator: (Voice in off)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A fickle impulse was forged by her heart and desire to keep him by her side.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Forever.<br>
 
-Once upon a time, a girl was born beside the people’s distrust. There was a reason: this child has a power, that others thought was evil. She could turn living things into lifeless objects. Sadly, the first try was unintentional.
 
-Yet, she stayed in isolation.
-
-Her mother still kept saying that everyone will love her - when she’ll grow up. The day she felt in love, her heart was opened up. But the boy felt no affection, aggressive was the moment of his (her, the) rejection.
-
-A fickle impulse was forged by her heart and desire to keep him by her side.
-
-Forever.
+***
